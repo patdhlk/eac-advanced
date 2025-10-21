@@ -16,6 +16,5 @@ jobs:
         uses: astral-sh/setup-uv@v7
       - name: Install dependencies
         run: uv sync
-      - uses: pre-commit/action@v3.0.1
-        with:
-          extra_args: --all-files
+      - name: run pre-commit
+        run: uv run pre-commit run --all-files
