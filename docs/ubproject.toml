@@ -1,0 +1,29 @@
+"$schema" = "https://ubcode.useblocks.com/ubproject.schema.json"
+
+[scripts]
+# requires installed https://docs.astral.sh/uv
+sphinx = "uv run --no-project --with 'sphinx,sphinx-needs~=6.0.1' sphinx-build -W -b html . _build"
+rm_build = "rm -rf _build"
+"sphinx:clean" = { chain = ["rm_build", "sphinx"] }
+
+[[needs.types]]
+directive = "req"
+title = "Requirement"
+prefix = "REQ"
+
+[[needs.types]]
+directive = "test"
+title = "Test"
+prefix = "Test"
+
+[[needs.extra_links]]
+option = "tests"
+outgoing = "Tests"
+incoming = "Tested by"
+
+[needs]
+schema_definitions_from_json = "schemas.json"
+
+[[needs.extra_options]]
+name = "asil"
+description = "Automotive Safety Integrity Level"

@@ -1,0 +1,15 @@
+project-includes = ["tools"]
+project-excludes = ["**/__pycache__", ".pytest_cache", ".ruff_cache", ".venv"]
+python-platform = "linux"
+python-version = "3.12.0"
+infer-with-first-use = false
+skip-interpreter-query = true
+site-package-path = [".venv/lib/python3.12/site-packages"]
+
+ignore-missing-imports = [
+    "pydantic",
+    "pydantic_settings",
+    "google.auth.credentials",
+    "google.cloud.logging",
+    "google.cloud.logging_v2.handlers",
+]

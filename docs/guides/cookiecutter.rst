@@ -1,0 +1,39 @@
+cookiecutter User Guides
+========================
+
+.. tip::
+
+   Official documentation for cookiecutter is available at https://cookiecutter.readthedocs.io/en/stable/
+
+.. note::
+
+   To use cookiecutter for template, use the following command:
+
+   .. code-block:: sh
+
+      uv run cookiecutter {url}
+
+Example URLs
+------------
+
+- Data Science
+
+  - https://github.com/drivendataorg/cookiecutter-data-science
+
+- Django
+
+  - https://github.com/cookiecutter/cookiecutter-django
+  - https://github.com/agconti/cookiecutter-django-rest
+  - https://github.com/vchaptsev/cookiecutter-django-vue
+  - https://github.com/chrisdev/wagtail-cookiecutter-foundation
+  - https://github.com/wemake-services/wemake-django-template
+
+- FastAPI
+
+  - https://github.com/fastapi/full-stack-fastapi-template
+
+- Flask
+
+  - https://github.com/cookiecutter-flask/cookiecutter-flask
+  - https://github.com/karec/cookiecutter-flask-restful
+  - https://github.com/italomaia/flask-empty

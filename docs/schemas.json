@@ -1,0 +1,51 @@
+{
+    "$defs": {
+        "type-req": {
+            "properties": {
+                "type": {
+                    "const": "req"
+                }
+            }
+        },
+        "safe-req": {
+            "allOf": [
+                {
+                    "$ref": "#/$defs/safe-need"
+                },
+                {
+                    "$ref": "#/$defs/type-req"
+                }
+            ]
+        },
+        "safe-need": {
+            "properties": {
+                "asil": {
+                    "enum": [
+                        "QM",
+                        "A",
+                        "B",
+                        "C",
+                        "D"
+                    ]
+                }
+            },
+            "required": [
+                "asil"
+            ]
+        }
+    },
+    "schemas": [
+        {
+            "id": "req",
+            "message": "Requirement missing ASIL level",
+            "select": {
+                "$ref": "#/$defs/type-req"
+            },
+            "validate": {
+                "local": {
+                    "$ref": "#/$defs/safe-req"
+                }
+            }
+        }
+    ]
+}
