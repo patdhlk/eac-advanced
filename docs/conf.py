@@ -21,7 +21,6 @@ extensions = [
     "sphinx.ext.viewcode",
     "sphinx.ext.napoleon",
     "sphinx.ext.intersphinx",
-
 ]
 
 templates_path = ["_templates"]
@@ -74,4 +73,4 @@ html_css_files = [
     "extra.css",
 ]
 
-needs_from_toml = "ubproject.toml"      
+needs_from_toml = "ubproject.toml"
