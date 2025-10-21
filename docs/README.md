@@ -1,6 +1,6 @@
 # Sphinx Documentation
 
-This directory contains the Sphinx documentation for python-uv.
+This directory contains the Sphinx documentation for eac-advanced.
 
 ## Building the Documentation
 

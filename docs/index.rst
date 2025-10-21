@@ -1,10 +1,10 @@
-.. python-uv documentation master file
+.. eac-advanced documentation master file
 
-Welcome to python-uv
-====================
+Welcome to eac-advanced
+=======================
 
-What is python-uv?
-------------------
+What is eac-advanced?
+---------------------
 
 This repository contains configurations to set up a Python development environment using VSCode's Dev Container feature.
 The environment includes uv and Ruff.

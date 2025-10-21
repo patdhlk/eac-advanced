@@ -16,7 +16,7 @@ Run pytest command
 
    ============================================= test session starts =============================================
    platform linux -- Python 3.12.6, pytest-8.3.4, pluggy-1.5.0
-   rootdir: /workspaces/python-uv
+   rootdir: /workspaces/eac-advanced
    configfile: pytest.ini
    testpaths: tests
    plugins: cov-6.0.0
